@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2.8.2] - 2027-01-01
+
 ## [2.8.1] - 2027-01-01
 
 ### Added
@@ -2060,7 +2062,9 @@ Table of contents are no longer empty if no level 1 headings are present, or if 
 
 Table cells now correctly apply the same line spacing as paragraphs and lists.
 
-[Unreleased]: https://github.com/dddanielliu/quarkdown/compare/v2.8.1...HEAD
+[Unreleased]: https://github.com/dddanielliu/quarkdown/compare/v2.8.2...HEAD
+
+[2.8.2]: https://github.com/dddanielliu/quarkdown/compare/v2.8.1...v2.8.2
 
 [2.8.1]: https://github.com/dddanielliu/quarkdown/compare/v2.8.0...v2.8.1
 

@@ -160,7 +160,6 @@ jobs:
       env:
         DOCKER_METADATA_ANNOTATIONS_LEVELS: manifest,index
 
-  # Builds each architecture on a native runner, pushing by digest only.
   image-build:
     if: github.ref_type == 'tag'
     needs: image-meta

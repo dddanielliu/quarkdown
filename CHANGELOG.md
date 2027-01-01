@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2.8.1] - 2027-01-01
+
 ### Added
 
 #### [Context propagation with `.provide` and `.context`](https://quarkdown.com/wiki/context-propagation)
@@ -32,14 +34,14 @@ In the following example, the `currency` value is provided from the `.pricing` f
 > Starter is **9 USD**
 > Pro is **29 USD**
 
-
 #### Language server: dynamic analysis
 
 The language server, powering Quarkdown Studio and the VS Code extension, now:
-- suggests functions and variables declared with `.function` and `.var`;
-- suggests parameters inside a `.function`'s body;
-- autocompletes `.super` calls inside `.extend`'s body;
-- shows compilation errors in code.
+
+-   suggests functions and variables declared with `.function` and `.var`;
+-   suggests parameters inside a `.function`'s body;
+-   autocompletes `.super` calls inside `.extend`'s body;
+-   shows compilation errors in code.
 
 #### [`_setup.qd` is now doctype-agnostic and repeatable](https://quarkdown.com/wiki/shared-setup)
 
@@ -101,7 +103,7 @@ Added `.encode {string} {format}` and `.decode {string} {format}`, supporting `b
 > Output:
 >
 > SGVsbG8sIHdvcmxkIQ==
-> 
+>
 > Hello, world!
 
 ### Changed
@@ -113,10 +115,11 @@ Revamped the `.doctype {docs}` layout, styling, and navigation interactions for 
 #### Language server: smoother completions
 
 The language server's completion engine now provides more accurate and context-aware suggestions, including:
-- Context-aware snippets: completions adapt to inline vs. block context, avoid inserting trailing spaces, keep inline parameters before body blocks (e.g. `.heading`, `.link`), and insert only the function name when renaming an existing call.
-- Native choice pickers: parameters with fixed allowed values now use snippet choice dropdowns instead of literal `a|b|c` placeholders.
-- Smarter parameter suggestions: typing a space now automatically triggers parameter completions, and suggestions no longer leak onto subsequent lines of prose.
-- Unclosed-brace value completions: allowed values are now suggested immediately after typing `{`, even before a closing `}` is present.
+
+-   Context-aware snippets: completions adapt to inline vs. block context, avoid inserting trailing spaces, keep inline parameters before body blocks (e.g. `.heading`, `.link`), and insert only the function name when renaming an existing call.
+-   Native choice pickers: parameters with fixed allowed values now use snippet choice dropdowns instead of literal `a|b|c` placeholders.
+-   Smarter parameter suggestions: typing a space now automatically triggers parameter completions, and suggestions no longer leak onto subsequent lines of prose.
+-   Unclosed-brace value completions: allowed values are now suggested immediately after typing `{`, even before a closing `}` is present.
 
 #### Slimmer math font
 
@@ -124,9 +127,9 @@ Math formulas now use a slimmer font weight that mirrors LaTeX's rendering.
 
 #### [`.keybinding`](https://quarkdown.com/wiki/keybindings)
 
-- Added the `platform` parameter (`auto`, `pc`, `macos`) to force PC or macOS modifier labels.
-- Keybinding labels now use a system sans-serif font instead of monospace.
-- `cmd` and `command` now always display `⌘` on all platforms. Use `mod` or `meta` for platform-aware primary modifiers.
+-   Added the `platform` parameter (`auto`, `pc`, `macos`) to force PC or macOS modifier labels.
+-   Keybinding labels now use a system sans-serif font instead of monospace.
+-   `cmd` and `command` now always display `⌘` on all platforms. Use `mod` or `meta` for platform-aware primary modifiers.
 
 ### Deprecated
 
@@ -134,27 +137,28 @@ Math formulas now use a slimmer font weight that mirrors LaTeX's rendering.
 
 `.include {docs}` is now deprecated and will be removed in v3.1.0.
 
-- In `main.qd`, replace `.include {docs}` with `.doctype {docs}`
-- On subdocuments, remove `.include {docs}`
+-   In `main.qd`, replace `.include {docs}` with `.doctype {docs}`
+-   On subdocuments, remove `.include {docs}`
 
->
 >  `main.qd`:
->  ```diff
->  .docname {My page}
->  .doclang {English}
->  - .include {docs}
->  + .doctype {docs}
->  
->  My home page...
->  ```
+>
+> ```diff
+> .docname {My page}
+> .doclang {English}
+> - .include {docs}
+> + .doctype {docs}
+>
+> My home page...
+> ```
 >
 >  `mypage.qd`:
->  ```diff
->  .docname {My page}
->  - .include {docs}
 >
->  My page content...
->  ```
+> ```diff
+> .docname {My page}
+> - .include {docs}
+>
+> My page content...
+> ```
 
 #### `.include {paper}` and `.include {latex-siunitx}` (breaking change)
 
@@ -2056,7 +2060,9 @@ Table of contents are no longer empty if no level 1 headings are present, or if 
 
 Table cells now correctly apply the same line spacing as paragraphs and lists.
 
-[Unreleased]: https://github.com/iamgio/quarkdown/compare/v2.8.0...HEAD
+[Unreleased]: https://github.com/dddanielliu/quarkdown/compare/v2.8.1...HEAD
+
+[2.8.1]: https://github.com/dddanielliu/quarkdown/compare/v2.8.0...v2.8.1
 
 [2.8.0]: https://github.com/iamgio/quarkdown/compare/v2.7.0...v2.8.0
 
